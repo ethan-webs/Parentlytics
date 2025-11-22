@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parentlytics - Understand Your Child's Unique Development</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%236AA2B8'%3E%3Cpath d='M12 2L13.09 8.26L22 9L13.09 9.74L12 16L10.91 9.74L2 9L10.91 8.26L12 2Z'/%3E%3C/svg%3E">
+</head>
+
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <span class="top-bar-text">
+                        <i class="fas fa-microphone-alt me-2"></i>
+                        Now featuring Speech & Language tracking!
+                    </span>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="#" class="login-link">Login</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <span class="brand-text">Parentlytics</span>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#features">Features</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#science">Science</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#download">Download</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#support">Support</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h1 class="hero-title">Understand Your Child's Unique Development</h1>
+                    <p class="hero-subtitle">Track milestones, celebrate progress, and gain confidence with data-driven insights that help you support your child's growth journey.</p>
+                    <div class="app-badges">
+                        <a href="#" class="app-badge">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                        </a>
+                        <a href="#" class="app-badge">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="dashboard-mockup">
+                        <div class="chart-container">
+                            <canvas id="growthChart" width="400" height="300"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Metrics Section -->
+    <section id="features" class="key-metrics">
+        <div class="container">
+            <h2 class="section-title">Track What Matters Most</h2>
+            <div class="row">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h3>Motor Skills</h3>
+                        <p>Monitor physical development milestones from crawling to walking and beyond.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <h3>Social Development</h3>
+                        <p>Track social interactions, emotional growth, and relationship building skills.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="fas fa-comments"></i>
+                        </div>
+                        <h3>Language & Speech</h3>
+                        <p>Follow vocabulary growth, pronunciation progress, and communication milestones.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="metric-card">
+                        <div class="metric-icon">
+                            <i class="fas fa-moon"></i>
+                        </div>
+                        <h3>Sleep Patterns</h3>
+                        <p>Understand sleep cycles and optimize rest for healthy development.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The Science Section -->
+    <section id="science" class="science">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">Backed by Science, Built for Parents</h2>
+                    <div class="quote-box">
+                        <blockquote>
+                            "Every child develops at their own pace. Parentlytics helps parents understand this journey with evidence-based insights that are both reassuring and actionable."
+                        </blockquote>
+                        <cite>Dr. Sarah Chen, Pediatric Development Specialist</cite>
+                    </div>
+                    <p class="science-text">
+                        Our platform is built on decades of child development research and validated by leading pediatricians. 
+                        We translate complex developmental data into simple, understandable insights that empower parents to 
+                        make informed decisions about their child's growth and development.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Privacy First Section -->
+    <section class="privacy">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Your Data, Your Control</h2>
+                    <div class="privacy-features">
+                        <div class="privacy-feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <div>
+                                <h4>End-to-End Encryption</h4>
+                                <p>All your child's data is encrypted and stored securely. Only you have access.</p>
+                            </div>
+                        </div>
+                        <div class="privacy-feature">
+                            <i class="fas fa-user-lock"></i>
+                            <div>
+                                <h4>Complete Ownership</h4>
+                                <p>You own your data. Download, delete, or export it anytime. No questions asked.</p>
+                            </div>
+                        </div>
+                        <div class="privacy-feature">
+                            <i class="fas fa-eye-slash"></i>
+                            <div>
+                                <h4>No Tracking</h4>
+                                <p>We never sell or share your data. Your family's privacy is our top priority.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="privacy-visual">
+                        <i class="fas fa-lock"></i>
+                        <h3>Privacy First</h3>
+                        <p>Built with your family's security in mind</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title text-center">What Parents Are Saying</h2>
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Finally, I understand my daughter's development timeline. The insights are so reassuring!"</p>
+                        <cite>- Maria Rodriguez, Mother of 2</cite>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"The sleep tracking helped us establish a better routine. Game changer!"</p>
+                        <cite>- James Wilson, Father of 1</cite>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"I feel more confident as a parent knowing I'm supporting my child's growth properly."</p>
+                        <cite>- Lisa Park, Mother of 3</cite>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download CTA Section -->
+    <section id="download" class="download-cta">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h2 class="section-title">Start Your Child's Development Journey Today</h2>
+                    <p class="cta-subtitle">Join thousands of parents who are already gaining confidence and insights about their child's growth.</p>
+                    <div class="app-badges">
+                        <a href="#" class="app-badge">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store">
+                        </a>
+                        <a href="#" class="app-badge">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5>Parentlytics</h5>
+                    <p>Empowering parents with data-driven insights for their child's development journey.</p>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6>Support</h6>
+                    <ul class="footer-links">
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#help">Help Center</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h6>Research Partners</h6>
+                    <ul class="footer-links">
+                        <li>Stanford Pediatrics</li>
+                        <li>Harvard Child Development</li>
+                        <li>Mayo Clinic Research</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h6>Contact</h6>
+                    <p>hello@parentlytics.com</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bottom Bar -->
+    <div class="bottom-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p>&copy; 2025 Parentlytics. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>Developed by <a href="https://RiverTheme.com" target="_blank" rel="noopener noreferrer">RiverTheme</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
